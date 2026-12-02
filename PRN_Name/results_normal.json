@@ -1,0 +1,222 @@
+[
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-01",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-01",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-02",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-02",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-03",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-03",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-04",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-04",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-05",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-05",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "PILOT_GROUP",
+    "event": "FAILURE_RATE_CHECKED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "INFO",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "REMAINING_GROUP",
+    "event": "ROLLOUT_CONTINUED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-06",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-06",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-07",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-07",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-08",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-08",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-09",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-09",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-10",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "normal",
+    "device_id": "DEV-10",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": 0.0
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-01",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-01",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-02",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-02",
+    "event": "UPDATE_FAILED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "FAILED",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-03",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-03",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-04",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-04",
+    "event": "UPDATE_FAILED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "FAILED",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-05",
+    "event": "UPDATE_STARTED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-05",
+    "event": "UPDATE_OK",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "OK",
+    "failure_rate": ""
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "PILOT_GROUP",
+    "event": "FAILURE_RATE_CHECKED",
+    "old_version": "v1.0",
+    "new_version": "v2.0",
+    "health": "INFO",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "PILOT_GROUP",
+    "event": "ROLLBACK_TRIGGERED",
+    "old_version": "v2.0",
+    "new_version": "v1.0",
+    "health": "FAILED",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-01",
+    "event": "ROLLBACK_DONE",
+    "old_version": "v2.0",
+    "new_version": "v1.0",
+    "health": "OK",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-02",
+    "event": "ROLLBACK_DONE",
+    "old_version": "v2.0",
+    "new_version": "v1.0",
+    "health": "OK",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-03",
+    "event": "ROLLBACK_DONE",
+    "old_version": "v2.0",
+    "new_version": "v1.0",
+    "health": "OK",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-04",
+    "event": "ROLLBACK_DONE",
+    "old_version": "v2.0",
+    "new_version": "v1.0",
+    "health": "OK",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "DEV-05",
+    "event": "ROLLBACK_DONE",
+    "old_version": "v2.0",
+    "new_version": "v1.0",
+    "health": "OK",
+    "failure_rate": 0.4
+  },
+  {
+    "timestamp": "2026-12-02T20:49:39",
+    "run_mode": "failure",
+    "device_id": "REMAINING_GROUP",
+    "event": "ROLLOUT_HALTED",
+    "old_version": "v1.0",
+    "new_version": "v1.0",
+    "health": "OK",
+    "failure_rate": 0.4
+  }
+]

@@ -1,0 +1,89 @@
+You are helping me build a small virtual IoT prototype for a university lab
+(SC3432, B.Tech CSE Sem V). Case: "Risk-aware OTA deployment".
+
+PROBLEM
+A connected fleet needs staged firmware updates with health monitoring and
+rollback to reduce disruption from failed releases.
+
+STEP 1 - PROJECT SETUP
+Inside the current workspace, create a folder named PRN_Name. Inside it
+create these files:
+  - main.py
+  - prompt.txt  (save an exact copy of this entire prompt text here)
+  - README.md
+  - modification_note.txt  (empty template with headings: "Question",
+    "Prediction", "Change made", "Result after re-run")
+Do not use any other folder. Python 3, standard library ONLY (csv, json,
+datetime, argparse, random). No pip installs, no real AWS credentials, no
+real firmware flashing, no network calls.
+
+STEP 2 - SIMULATION DESIGN (main.py)
+Represent 10 virtual devices, IDs DEV-01 to DEV-10. Each device has:
+device_id, firmware_version (starts at "v1.0"), health ("OK" or "FAILED"),
+and previous_version (to support rollback).
+
+Structure the code in clearly commented sections:
+  1. Virtual device layer: a Device class or dict; function
+     simulate_update(device, target_version, force_fail) that sets the new
+     version and then the health state. force_fail=True makes it FAILED.
+     Label it: "# MOCK: virtual device, no real flashing".
+  2. Edge/Fleet manager layer: functions update_pilot_group(),
+     calculate_failure_rate(), rollback_pilot_group(),
+     update_remaining_group().
+  3. Cloud/Logging layer: log_event() that appends every event to an
+     in-memory list and, at the end, writes results.csv with columns:
+     timestamp, run_mode, device_id, event, old_version, new_version,
+     health, failure_rate. Also write results.json with the same data.
+     Label it: "# MOCK: cloud logging service".
+  4. Test runner and main().
+
+PRINCIPAL FEATURE (staged rollout with rollback)
+  - Pilot group = the first 5 devices (DEV-01 to DEV-05).
+  - Step A: update the pilot group from v1.0 to v2.0.
+  - Step B: check health of every pilot device and compute
+    failure_rate = failed_pilot_devices / 5.
+  - Step C: set FAILURE_THRESHOLD = 0.20 as a constant at the top of the file.
+    If failure_rate > FAILURE_THRESHOLD: stop the rollout, restore every
+    pilot device to its previous version (v1.0) with health "OK", and do NOT
+    touch DEV-06 to DEV-10.
+    Otherwise: update DEV-06 to DEV-10 to v2.0 as well.
+  - Log every action (UPDATE_STARTED, UPDATE_OK, UPDATE_FAILED,
+    FAILURE_RATE_CHECKED, ROLLBACK_TRIGGERED, ROLLBACK_DONE,
+    ROLLOUT_CONTINUED, ROLLOUT_HALTED) with a datetime timestamp.
+
+TEST MODES (use argparse: python main.py --mode normal | failure)
+  - normal: no forced failures. Expect failure_rate 0.0, rollout continues,
+    all 10 devices end on v2.0.
+  - failure: FIXED input, force exactly two pilot devices (DEV-02 and DEV-04)
+    to fail. Expect failure_rate 0.4 (> 20%), rollback triggered, DEV-01 to
+    DEV-05 back on v1.0, DEV-06 to DEV-10 never updated (still v1.0).
+  Use fixed inputs only (no randomness without random.seed(42)) so results
+  are repeatable.
+
+AUTOMATIC VERIFICATION
+At the end of each mode, run assertions and print clear lines such as
+"PASS: pilot rolled back to v1.0" or "FAIL: ...":
+  - failure mode: all pilot devices on v1.0; DEV-06..DEV-10 on v1.0 and never
+    had an UPDATE_STARTED event; ROLLBACK_TRIGGERED exists in the log.
+  - normal mode: all 10 devices on v2.0; no rollback event.
+Also print a final fleet table (device_id, version, health) to the terminal.
+
+OUTPUT
+  - Terminal interface only (no dashboard).
+  - Save results to results.csv and results.json inside the PRN_Name folder.
+    Use a separate filename per mode (results_normal.csv, results_failure.csv)
+    so both runs' evidence is kept.
+
+README.md must contain: case title, short description, how to run
+(python main.py --mode normal, python main.py --mode failure), the list of
+files, the expected output for each mode, and a clear note that all devices
+and cloud services are mocked/simulated.
+
+CODE QUALITY
+Keep the code simple and beginner-readable: small functions, comments on
+every section, meaningful variable names, no unnecessary libraries. Keep it
+under about 200 lines.
+
+When finished, run both modes yourself, show me the terminal output, and
+list the files created.
+
