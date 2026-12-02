@@ -11,7 +11,7 @@ A virtual IoT prototype for **SC3432 (B.Tech CSE Sem V)** demonstrating staged O
 ```text
 .
 ├── README.md
-└── PRN_Name/
+└── SCFU124062_sakshi/
     ├── main.py                  # Core simulation, staged rollout, and automated checks
     ├── README.md                # Lab documentation
     ├── prompt.txt               # Exact lab prompt specification
@@ -46,7 +46,7 @@ A virtual IoT prototype for **SC3432 (B.Tech CSE Sem V)** demonstrating staged O
 Requires Python 3 (no external packages needed):
 
 ```bash
-cd PRN_Name
+cd SCFU124062_sakshi
 python3 main.py --mode normal
 python3 main.py --mode failure
 ```
@@ -58,9 +58,10 @@ python3 main.py --mode failure
 ### Normal Mode (`--mode normal`)
 - `failure_rate = 0.00` (within `0.20` threshold) → all 10 devices updated to `v2.0`.
 
-![Normal Mode Output](PRN_Name/output_normal_ss.png)
+![Normal Mode Output](SCFU124062_sakshi/output_normal_ss.png)
 
 ### Failure Mode (`--mode failure`)
 - `DEV-02` and `DEV-04` fail (`failure_rate = 0.40 > 0.20`) → pilot group rolled back to `v1.0`, `DEV-06` to `DEV-10` never touched.
 
-![Failure Mode Output](PRN_Name/output_failure_ss.png)
+![Failure Mode Output](SCFU124062_sakshi/output_failure_ss.png)
+

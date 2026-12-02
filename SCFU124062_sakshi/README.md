@@ -4,7 +4,7 @@ A virtual IoT lab prototype (SC3432, B.Tech CSE Sem V) demonstrating staged Over
 
 > **Simulation Notice:** All devices, firmware flashing operations, and cloud logging services in this project are **mocked/simulated** in Python using the standard library only. No real hardware, firmware flashing, AWS credentials, or network calls are used.
 
-## Files in `PRN_Name/`
+## Files in `SCFU124062_sakshi/`
 
 - `main.py` — Virtual device layer, edge/fleet manager layer, mock cloud logging layer, staged rollout logic, automated verification assertions, and CLI runner.
 - `prompt.txt` — Exact copy of the lab prompt specification.
@@ -15,14 +15,14 @@ A virtual IoT lab prototype (SC3432, B.Tech CSE Sem V) demonstrating staged Over
 
 ## How to Run
 
-From inside the `PRN_Name` folder (requires Python 3):
+From inside the `SCFU124062_sakshi` folder (requires Python 3):
 
 ```bash
 python main.py --mode normal
 python main.py --mode failure
 ```
 
-(You can also run `python3 PRN_Name/main.py --mode normal` from the parent workspace directory.)
+(You can also run `python3 SCFU124062_sakshi/main.py --mode normal` from the parent workspace directory.)
 
 ## Expected Output
 
