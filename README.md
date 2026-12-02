@@ -1,5 +1,10 @@
 # Risk-Aware OTA Deployment (Virtual IoT Prototype)
 
+- **Student Name:** Sakshi Bhosale
+- **PRN:** `SCFU124062`
+- **Year / Program:** 3rd Year, B.Tech CSE (Sem V)
+- **Course:** SC3432
+
 A virtual IoT prototype for **SC3432 (B.Tech CSE Sem V)** demonstrating staged Over-The-Air (OTA) firmware updates across a 10-device connected fleet (`DEV-01` to `DEV-10`) with automated health monitoring, failure-rate gating, and automatic rollback.
 
 > **Simulation Notice:** All devices, firmware updates, and cloud logging services are **mocked/simulated** using Python 3 standard library modules only (`argparse`, `csv`, `datetime`, `json`, `os`, `random`). No real hardware, firmware flashing, AWS credentials, or network calls are used.
